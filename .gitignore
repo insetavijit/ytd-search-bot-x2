@@ -10,3 +10,7 @@ wheels/
 .venv
 store/
 output/
+
+# Secrets
+cookies.txt
+

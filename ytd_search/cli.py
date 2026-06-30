@@ -8,6 +8,7 @@ def main():
     parser.add_argument("--clean", action="store_true", help="Clear the DuckDB storage for a fresh session")
     parser.add_argument("--csv", nargs="?", const="results.csv", metavar="FILE", help="Export DuckDB results to a CSV file in output/ (default: results.csv)")
     parser.add_argument("--max", type=int, default=10, help="Maximum number of results to fetch per search")
+    parser.add_argument("--cookies", type=str, metavar="FILE", help="Path to a cookies.txt file to bypass YouTube bot detection and fetch full metadata")
     
     args = parser.parse_args()
     
@@ -19,7 +20,7 @@ def main():
     setup_db(conn)
     
     if args.query:
-        search_youtube(args.query, conn, max_results=args.max)
+        search_youtube(args.query, conn, max_results=args.max, cookies_file=args.cookies)
         
     if args.csv:
         export_csv(conn, filename=args.csv)

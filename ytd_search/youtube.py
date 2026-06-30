@@ -6,12 +6,15 @@ from rich.table import Table
 from ytd_search.utils import format_duration, format_date, format_number
 from ytd_search.database import save_result
 
-def search_youtube(query, conn, max_results=10):
+def search_youtube(query, conn, max_results=10, cookies_file=None):
     ydl_opts = {
         'quiet': True,
-        'extract_flat': True,
+        'extract_flat': False if cookies_file else True,
         'ignoreerrors': True,
     }
+    
+    if cookies_file:
+        ydl_opts['cookiefile'] = cookies_file
     
     console = Console(width=160)
     
