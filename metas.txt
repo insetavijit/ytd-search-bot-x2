@@ -1,0 +1,31 @@
+# yt-dlp Metadata Fields
+
+`yt-dlp` extracts an incredible amount of metadata during a full extraction. Below is a list of the most useful and commonly used metadata fields it can pull from a YouTube video:
+
+## Basic Video Info
+* `id`: The YouTube video ID (e.g., `9bZkp7q19f0`)
+* `title`: The full title of the video
+* `description`: The complete text in the video description box
+* `upload_date`: Exact date the video was uploaded (formatted as `YYYYMMDD`)
+* `duration`: The length of the video (in seconds)
+* `tags`: A list of all tags the creator added to the video
+* `categories`: The YouTube category the video belongs to (e.g., "Music", "Gaming")
+
+## Statistics & Engagement
+* `view_count`: Exact number of total views
+* `like_count`: Exact number of likes
+* `comment_count`: Exact number of comments on the video
+* `concurrent_viewers`: Number of people watching right now (if it's a livestream)
+
+## Channel & Creator Info
+* `channel`: The name of the channel (e.g., "officialpsy")
+* `channel_follower_count`: The exact number of subscribers the channel has
+* `channel_id`: The unique background ID of the channel
+* `channel_url`: Direct link to the channel page
+* `uploader`: Usually the same as the channel name
+
+## Media & Assets
+* `thumbnail`: The direct URL to the highest-quality thumbnail image
+* `formats`: A massive list of every available video quality, audio track, and codec available for download
+* `subtitles`: Any closed captions or subtitles uploaded for the video (including auto-generated ones)
+* `chapters`: The timestamps and titles for any video chapters the creator added
