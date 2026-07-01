@@ -13,4 +13,4 @@ output/
 
 # Secrets
 cookies.txt
-
+.env
