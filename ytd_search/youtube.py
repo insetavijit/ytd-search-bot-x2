@@ -6,7 +6,7 @@ from rich.table import Table
 from ytd_search.utils import format_duration, format_date, format_number
 from ytd_search.database import save_result
 
-def search_youtube(query, conn, max_results=10, cookies_file=None):
+def search_youtube(query, conn, max_results=10, cookies_file=None, show=False):
     ydl_opts = {
         'quiet': True,
         'extract_flat': False if cookies_file else True,
@@ -18,8 +18,40 @@ def search_youtube(query, conn, max_results=10, cookies_file=None):
     
     console = Console(width=160)
     
+    try:
+        cached_results = conn.execute(
+            "SELECT length, title, upload_date, comments, url FROM youtube_search WHERE query = ? LIMIT ?",
+            (query, max_results)
+        ).fetchall()
+    except Exception:
+        cached_results = []
+        
+    if cached_results and len(cached_results) > 0:
+        if show:
+            console.print(f"\n[bold green]Loaded from DuckDB cache for '{query}'...[/bold green]\n")
+            table = Table(box=None, header_style="bold magenta", padding=(0, 2))
+            
+            table.add_column("Length", justify="right", style="cyan", no_wrap=True)
+            table.add_column("Title", style="white", no_wrap=True)
+            table.add_column("Upload Date", style="green", no_wrap=True)
+            table.add_column("Comments", justify="right", style="yellow", no_wrap=True)
+            table.add_column("URL", style="blue", no_wrap=True)
+            
+            for row in cached_results:
+                title = row[1]
+                if len(title) > 40:
+                    title = title[:37] + "..."
+                table.add_row(str(row[0]), title, str(row[2]), str(row[3]), str(row[4]))
+                
+            console.print(table)
+            console.print()
+        return len(cached_results), 'cache'
+    
+    result_count = 0
+    
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-        console.print(f"\n[bold cyan]Searching YouTube for '{query}'...[/bold cyan]\n")
+        if show:
+            console.print(f"\n[bold cyan]Searching YouTube for '{query}'...[/bold cyan]\n")
         result = ydl.extract_info(f"ytsearch{max_results}:{query}", download=False)
         
         if result and 'entries' in result:
@@ -54,10 +86,15 @@ def search_youtube(query, conn, max_results=10, cookies_file=None):
                 
                 save_result(conn, url, title, length, upload_date, comments, query, search_time)
                 
-                if len(title) > 40:
-                    title = title[:37] + "..."
-                    
-                table.add_row(length, title, upload_date, comments, url)
+                if show:
+                    if len(title) > 40:
+                        title = title[:37] + "..."
+                        
+                    table.add_row(length, title, upload_date, comments, url)
+                result_count += 1
                 
-            console.print(table)
-            console.print()
+            if show:
+                console.print(table)
+                console.print()
+            
+    return result_count, 'live'

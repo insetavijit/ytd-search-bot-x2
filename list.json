@@ -1,0 +1,394 @@
+[
+  {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman"
+  },
+  {
+    "title": "The Great Mental Models",
+    "author": "Shane Parrish"
+  },
+  {
+    "title": "Thinking in Systems",
+    "author": "Donella H. Meadows"
+  },
+  {
+    "title": "The Black Swan",
+    "author": "Nassim Nicholas Taleb"
+  },
+  {
+    "title": "Fooled by Randomness",
+    "author": "Nassim Nicholas Taleb"
+  },
+  {
+    "title": "Superforecasting",
+    "author": "Philip E. Tetlock & Dan Gardner"
+  },
+  {
+    "title": "Range",
+    "author": "David Epstein"
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear"
+  },
+  {
+    "title": "Deep Work",
+    "author": "Cal Newport"
+  },
+  {
+    "title": "Getting Things Done",
+    "author": "David Allen"
+  },
+  {
+    "title": "Make It Stick",
+    "author": "Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel"
+  },
+  {
+    "title": "Peak",
+    "author": "Anders Ericsson & Robert Pool"
+  },
+  {
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey"
+  },
+  {
+    "title": "Four Thousand Weeks",
+    "author": "Oliver Burkeman"
+  },
+  {
+    "title": "Influence",
+    "author": "Robert B. Cialdini"
+  },
+  {
+    "title": "Pre-Suasion",
+    "author": "Robert B. Cialdini"
+  },
+  {
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie"
+  },
+  {
+    "title": "Made to Stick",
+    "author": "Chip Heath & Dan Heath"
+  },
+  {
+    "title": "The Righteous Mind",
+    "author": "Jonathan Haidt"
+  },
+  {
+    "title": "Yes! 50 Scientifically Proven Ways to Be Persuasive",
+    "author": "Noah Goldstein, Steve Martin & Robert B. Cialdini"
+  },
+  {
+    "title": "Never Eat Alone",
+    "author": "Keith Ferrazzi"
+  },
+  {
+    "title": "Give and Take",
+    "author": "Adam Grant"
+  },
+  {
+    "title": "The Startup of You",
+    "author": "Reid Hoffman & Ben Casnocha"
+  },
+  {
+    "title": "How to Know a Person",
+    "author": "David Brooks"
+  },
+  {
+    "title": "The Trusted Advisor",
+    "author": "David H. Maister, Charles H. Green & Robert M. Galford"
+  },
+  {
+    "title": "Never Split the Difference",
+    "author": "Chris Voss"
+  },
+  {
+    "title": "Getting to Yes",
+    "author": "Roger Fisher, William Ury & Bruce Patton"
+  },
+  {
+    "title": "Bargaining for Advantage",
+    "author": "G. Richard Shell"
+  },
+  {
+    "title": "Difficult Conversations",
+    "author": "Douglas Stone, Bruce Patton & Sheila Heen"
+  },
+  {
+    "title": "Crucial Conversations",
+    "author": "Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler"
+  },
+  {
+    "title": "SPIN Selling",
+    "author": "Neil Rackham"
+  },
+  {
+    "title": "The Challenger Sale",
+    "author": "Matthew Dixon & Brent Adamson"
+  },
+  {
+    "title": "To Sell Is Human",
+    "author": "Daniel H. Pink"
+  },
+  {
+    "title": "The Qualified Sales Leader",
+    "author": "John McMahon"
+  },
+  {
+    "title": "The JOLT Effect",
+    "author": "Matthew Dixon & Ted McKenna"
+  },
+  {
+    "title": "On Writing Well",
+    "author": "William Zinsser"
+  },
+  {
+    "title": "Thank You for Arguing",
+    "author": "Jay Heinrichs"
+  },
+  {
+    "title": "Talk Like TED",
+    "author": "Carmine Gallo"
+  },
+  {
+    "title": "Nonviolent Communication",
+    "author": "Marshall B. Rosenberg"
+  },
+  {
+    "title": "The Pyramid Principle",
+    "author": "Barbara Minto"
+  },
+  {
+    "title": "The Art of Explanation",
+    "author": "Lee LeFever"
+  },
+  {
+    "title": "Positioning",
+    "author": "Al Ries & Jack Trout"
+  },
+  {
+    "title": "This Is Marketing",
+    "author": "Seth Godin"
+  },
+  {
+    "title": "Obviously Awesome",
+    "author": "April Dunford"
+  },
+  {
+    "title": "Building a StoryBrand",
+    "author": "Donald Miller"
+  },
+  {
+    "title": "Scientific Advertising",
+    "author": "Claude C. Hopkins"
+  },
+  {
+    "title": "Contagious",
+    "author": "Jonah Berger"
+  },
+  {
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel"
+  },
+  {
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham"
+  },
+  {
+    "title": "A Random Walk Down Wall Street",
+    "author": "Burton G. Malkiel"
+  },
+  {
+    "title": "One Up On Wall Street",
+    "author": "Peter Lynch"
+  },
+  {
+    "title": "The Simple Path to Wealth",
+    "author": "JL Collins"
+  },
+  {
+    "title": "Poor Charlie's Almanack",
+    "author": "Charles T. Munger"
+  },
+  {
+    "title": "Trading in the Zone",
+    "author": "Mark Douglas"
+  },
+  {
+    "title": "Trade Your Way to Financial Freedom",
+    "author": "Van K. Tharp"
+  },
+  {
+    "title": "The New Trading for a Living",
+    "author": "Alexander Elder"
+  },
+  {
+    "title": "Technical Analysis of the Financial Markets",
+    "author": "John J. Murphy"
+  },
+  {
+    "title": "Market Wizards",
+    "author": "Jack D. Schwager"
+  },
+  {
+    "title": "Unknown Market Wizards",
+    "author": "Jack D. Schwager"
+  },
+  {
+    "title": "Algorithmic Trading",
+    "author": "Ernest P. Chan"
+  },
+  {
+    "title": "Trading and Exchanges",
+    "author": "Larry Harris"
+  },
+  {
+    "title": "The Art of Currency Trading",
+    "author": "Brent Donnelly"
+  },
+  {
+    "title": "Advances in Financial Machine Learning",
+    "author": "Marcos López de Prado"
+  },
+  {
+    "title": "The Personal MBA",
+    "author": "Josh Kaufman"
+  },
+  {
+    "title": "Good Strategy Bad Strategy",
+    "author": "Richard P. Rumelt"
+  },
+  {
+    "title": "High Output Management",
+    "author": "Andrew S. Grove"
+  },
+  {
+    "title": "The Lean Startup",
+    "author": "Eric Ries"
+  },
+  {
+    "title": "Zero to One",
+    "author": "Peter Thiel"
+  },
+  {
+    "title": "The Hard Thing About Hard Things",
+    "author": "Ben Horowitz"
+  },
+  {
+    "title": "The Effective Executive",
+    "author": "Peter F. Drucker"
+  },
+  {
+    "title": "Radical Candor",
+    "author": "Kim Scott"
+  },
+  {
+    "title": "Multipliers",
+    "author": "Liz Wiseman"
+  },
+  {
+    "title": "The Five Dysfunctions of a Team",
+    "author": "Patrick Lencioni"
+  },
+  {
+    "title": "Drive",
+    "author": "Daniel H. Pink"
+  },
+  {
+    "title": "Turn the Ship Around!",
+    "author": "L. David Marquet"
+  },
+  {
+    "title": "Basic Economics",
+    "author": "Thomas Sowell"
+  },
+  {
+    "title": "The Wealth of Nations",
+    "author": "Adam Smith"
+  },
+  {
+    "title": "The Lessons of History",
+    "author": "Will Durant & Ariel Durant"
+  },
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari"
+  },
+  {
+    "title": "The Beginning of Infinity",
+    "author": "David Deutsch"
+  },
+  {
+    "title": "The Millionaire Real Estate Investor",
+    "author": "Gary Keller"
+  },
+  {
+    "title": "The Book on Rental Property Investing",
+    "author": "Brandon Turner"
+  },
+  {
+    "title": "The ABCs of Real Estate Investing",
+    "author": "Ken McElroy"
+  },
+  {
+    "title": "What Every Real Estate Investor Needs to Know About Cash Flow",
+    "author": "Frank Gallinelli"
+  },
+  {
+    "title": "The Real Estate Game",
+    "author": "William J. Poorvu"
+  },
+  {
+    "title": "Real Estate Finance and Investments",
+    "author": "Peter Linneman"
+  },
+  {
+    "title": "Investing in REITs",
+    "author": "Ralph L. Block"
+  },
+  {
+    "title": "Professional Real Estate Development",
+    "author": "Richard Peiser & David Hamilton"
+  },
+  {
+    "title": "Commercial Real Estate Analysis and Investments",
+    "author": "David Geltner et al."
+  },
+  {
+    "title": "The Intelligent REIT Investor",
+    "author": "Stephanie Krewson-Kelly & R. Brad Thomas"
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato"
+  },
+  {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli"
+  },
+  {
+    "title": "Why Nations Fail",
+    "author": "Daron Acemoglu & James A. Robinson"
+  },
+  {
+    "title": "The Origins of Political Order",
+    "author": "Francis Fukuyama"
+  },
+  {
+    "title": "Diplomacy",
+    "author": "Henry Kissinger"
+  },
+  {
+    "title": "The Tragedy of Great Power Politics",
+    "author": "John J. Mearsheimer"
+  },
+  {
+    "title": "Prisoners of Geography",
+    "author": "Tim Marshall"
+  },
+  {
+    "title": "The Dictator's Handbook",
+    "author": "Bruce Bueno de Mesquita & Alastair Smith"
+  }
+]

@@ -2,13 +2,15 @@ import duckdb
 import os
 
 DB_DIR = 'store'
-DB_PATH = os.path.join(DB_DIR, 'ytd_results.duckdb')
 OUT_DIR = 'output'
 
-def get_connection():
+def get_connection(prefix=None):
     if not os.path.exists(DB_DIR):
         os.makedirs(DB_DIR)
-    return duckdb.connect(DB_PATH)
+        
+    db_filename = f"{prefix}_ytd_results.duckdb" if prefix else "ytd_results.duckdb"
+    db_path = os.path.join(DB_DIR, db_filename)
+    return duckdb.connect(db_path)
 
 def setup_db(conn):
     conn.execute("""
