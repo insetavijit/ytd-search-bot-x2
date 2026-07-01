@@ -47,3 +47,30 @@ def export_csv(conn, filename="results.csv"):
     csv_path = os.path.join(OUT_DIR, os.path.basename(filename))
     conn.execute(f"COPY youtube_search TO '{csv_path}' (HEADER, DELIMITER ',')")
     print(f"Exported all database results to {csv_path}")
+
+def print_status(conn):
+    from rich.console import Console
+    from rich.table import Table
+    
+    try:
+        total = conn.execute("SELECT COUNT(*) FROM youtube_search").fetchone()[0]
+        results = conn.execute("SELECT query, COUNT(*) FROM youtube_search GROUP BY query ORDER BY COUNT(*) DESC").fetchall()
+    except duckdb.CatalogException:
+        # Table doesn't exist yet
+        print("Database is empty or not initialized.")
+        return
+
+    console = Console()
+    console.print(f"\n[bold cyan]Database Status[/bold cyan]")
+    console.print(f"Total items stored: [bold green]{total}[/bold green]\n")
+    
+    if total > 0:
+        table = Table(box=None, header_style="bold magenta", padding=(0, 2))
+        table.add_column("Keyword", style="white")
+        table.add_column("Items Count", justify="right", style="cyan")
+        
+        for query, count in results:
+            table.add_row(str(query), str(count))
+            
+        console.print(table)
+        console.print()
