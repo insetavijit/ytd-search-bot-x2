@@ -26,6 +26,7 @@ build-backend = "hatchling.build"
 dev = [
     "ipykernel>=7.3.0",
     "pandas>=3.0.3",
+    "polars>=1.0.0",
 ]
 
 [tool.hatch.build.targets.wheel]
